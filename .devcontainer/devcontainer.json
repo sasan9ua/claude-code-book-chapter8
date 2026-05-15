@@ -13,7 +13,7 @@
     "CLAUDE_CODE_DANGEROUSLY_SKIP_PERMISSIONS": "1"
   },
   "mounts": [
-    "source=${localEnv:HOME}/.claude,target=/home/vscode/.claude,type=bind,consistency=cached"
+    "source=${localEnv:USERPROFILE}/.claude,target=/home/vscode/.claude,type=bind,consistency=cached"
   ],
   "postCreateCommand": "npm install"
 }
