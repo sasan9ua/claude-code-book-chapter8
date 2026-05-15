@@ -8,5 +8,12 @@
     },
     "ghcr.io/anthropics/devcontainer-features/claude-code:1.0": {}
   },
+  "remoteUser": "vscode",
+  "containerEnv": {
+    "CLAUDE_CODE_DANGEROUSLY_SKIP_PERMISSIONS": "1"
+  },
+  "mounts": [
+    "source=${localEnv:HOME}/.claude,target=/home/vscode/.claude,type=bind,consistency=cached"
+  ],
   "postCreateCommand": "npm install"
 }
